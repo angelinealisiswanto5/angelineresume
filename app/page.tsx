@@ -7,25 +7,32 @@ const navigation = [
 
 const experiences = [
   {
-    period: "2023 — PRESENT",
-    role: "Independent Designer",
-    company: "Freelance",
+    period: "SEPTEMBER 2025 — JUNE 2026",
+    role: "Member of the Competency and Venture department",
+    company: "Perhimpunan Persahabatan Indonesia Tiongkok (PPIT)",
     details:
-      "Partnering with people and small teams to shape thoughtful brands and digital experiences from first idea to final detail.",
+      "Joined an Indonesian student body organization based in China. In charge of connecting Indonesian students and alumni studying or studied in China through a networking platform. Collaborated with the organization branch in Shenzhen to make a business competition for University students in China",
   },
   {
-    period: "2021 — 2023",
-    role: "Digital Designer",
-    company: "Company Name",
+    period: "MAY 2024 — JUNE 2025",
+    role: "Leader & Founder",
+    company: "COOKIE FUND",
     details:
-      "Designed clear, approachable web experiences and helped turn complex ideas into useful products.",
+      "Established Cookie fund, a fundraising organization aiming to provide financial support to humanitarian aid organization. Led the organization (includes recruitment and management) Manage planning and donatios. Accomplished to raise 3 million rupiah.",
   },
   {
-    period: "2019 — 2021",
-    role: "Junior Designer",
-    company: "Studio Name",
+    period: " SEPTEMBER 2024",
+    role: "Intern",
+    company: "PT.Furnimart Mebelindo Sakti",
     details:
-      "Built a strong foundation in visual design, collaboration, and bringing creative concepts to life.",
+      "Assisting with budgeting and financial report analysis 2 Weeks of practical experience",
+  },
+  {
+    period: " JULY 2022 - JUNE 2023",
+    role: "President",
+    company: "Bye Bye Plastic Bag",
+    details:
+      "Led the organization as the president of the organization. Started campaigns about no-plastic and less-plastic movements. Collaborate with a trash bank to renew recyclable waste",
   },
 ];
 
