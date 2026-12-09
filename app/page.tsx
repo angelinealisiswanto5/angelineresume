@@ -6,12 +6,11 @@ const navigation = [
 ];
 const skills = [
   {
-   
     skill: "Mandarin",
     details:
       "Joined an Indonesian student body organization based in China. In charge of connecting Indonesian students and alumni studying or studied in China through a networking platform. Collaborated with the organization branch in Shenzhen to make a business competition for University students in China",
   },
-}
+];
 
 const experiences = [
   {
@@ -148,13 +147,13 @@ export default function Home() {
         </div>
         
       </section>
-      <section className="experience-section" id="experience">
+      <section className="experience-section" id="skills">
         <div className="experience-heading">
           <div>
-            <p className="section-eyebrow">HERE'S MY SKILL SET</p>
+            <p className="section-eyebrow">HERE&apos;S MY SKILL SET</p>
             <h2>Skills</h2>
           </div>
-          <div className="experience-counter" aria-label={`${skills.length} experience entries`}>
+          <div className="experience-counter" aria-label={`${skills.length} skill entries`}>
             <span className="counter-number">{String(skills.length).padStart(2, "0")}</span>
             <span className="counter-label">SKILL<br />SET</span>
           </div>
