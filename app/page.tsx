@@ -4,6 +4,14 @@ const navigation = [
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
+const skills = [
+  {
+   
+    skill: "Mandarin",
+    details:
+      "Joined an Indonesian student body organization based in China. In charge of connecting Indonesian students and alumni studying or studied in China through a networking platform. Collaborated with the organization branch in Shenzhen to make a business competition for University students in China",
+  },
+}
 
 const experiences = [
   {
@@ -138,7 +146,32 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <p className="experience-note">Sample experience — update titles, dates, and details to make this yours.</p>
+        
+      </section>
+      <section className="experience-section" id="experience">
+        <div className="experience-heading">
+          <div>
+            <p className="section-eyebrow">HERE'S MY SKILL SET</p>
+            <h2>Skills</h2>
+          </div>
+          <div className="experience-counter" aria-label={`${skills.length} experience entries`}>
+            <span className="counter-number">{String(skills.length).padStart(2, "0")}</span>
+            <span className="counter-label">SKILL<br />SET</span>
+          </div>
+        </div>
+
+        <div className="experience-list">
+          {skills.map((data, index) => (
+            <article className="experience-item" key={data.skill}>
+              <span className="experience-index">0{index + 1}</span>
+              <div className="experience-role">
+                <h3>{data.skill}</h3>
+              </div>
+              <p className="experience-details">{data.details}</p>
+            </article>
+          ))}
+        </div>
+        
       </section>
 
       <footer className="page-footer" id="contact">
