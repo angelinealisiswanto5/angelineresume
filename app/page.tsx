@@ -24,8 +24,8 @@ const education = [
     Institution: "East China Normal University(华东师范大学)",
     Major: "Chinese Intensive Program ",
     Merit: "-",
-  }
-    {
+  },
+  {
     GraduationYear: "2027",
     Institution: "East China Normal University(华东师范大学)",
     Major: "Pre Advanced Business Chinese Program ",
@@ -167,13 +167,13 @@ export default function Home() {
         </div>
         
       </section>
-      <section className="experience-section" id="Education">
+      <section className="experience-section" id="education">
         <div className="experience-heading">
           <div>
-            <p className="section-eyebrow">HERE&apos;S MY SKILL SET</p>
-            <h2>Skills</h2>
+            <p className="section-eyebrow">WHERE I&apos;VE STUDIED</p>
+            <h2>Education</h2>
           </div>
-          <div className="experience-counter" aria-label={`${education.length} skill entries`}>
+          <div className="experience-counter" aria-label={`${education.length} education entries`}>
             <span className="counter-number">{String(education.length).padStart(2, "0")}</span>
             <span className="counter-label">EDUCATION<br />BACKGROUND</span>
           </div>
