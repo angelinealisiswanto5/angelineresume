@@ -90,8 +90,8 @@ export default function Home() {
             Keep
             <br />
             Moving <span>Forward</span>
-            <br />
-           .
+            
+           
           </h1>
           <p className="hero-description">
             I&apos;m Angeline, I&apos;m studying biomedical science undergraduate degree in Hongkong/China and 
@@ -104,17 +104,17 @@ export default function Home() {
 
         <a className="feature-card" id="work" href="#contact" aria-label="Get in touch about a project">
           <div className="card-topline">
-            <span>DESIGN THAT FEELS LIKE YOU</span>
-            <span>01 / 03</span>
+            <span>This is me</span>
+            <span>5 August,2006 </span>
           </div>
           <div className="artwork" aria-hidden="true">
             <div className="artwork-orbit orbit-one" />
             <div className="artwork-orbit orbit-two" />
             <div className="artwork-disc" />
-            <span className="artwork-caption">A little more human.</span>
+            <span className="artwork-caption"></span>
           </div>
           <div className="card-bottomline">
-            <span>Independent by design.</span>
+            <span>Angeline ALisiswanto Fransiscus</span>
             <span className="round-arrow" aria-hidden="true">↗</span>
           </div>
         </a>
@@ -174,8 +174,8 @@ export default function Home() {
       </section>
 
       <footer className="page-footer" id="contact">
-        <span>DESIGNING WITH INTENTION</span>
-        <a href="mailto:hello@example.com">HAVE A PROJECT IN MIND? <span aria-hidden="true">↗</span></a>
+        <span>Base in Shanghai</span>
+        <a href="mailto:Angelinealisiswanto5@gmail.com"> Angelinealisiswanto5@gmail.com<span aria-hidden="true">↗</span></a>
         <span>© 2026 ANGELINE</span>
       </footer>
     </main>
