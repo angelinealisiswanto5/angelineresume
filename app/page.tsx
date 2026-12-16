@@ -87,15 +87,15 @@ export default function Home() {
         <div className="hero-copy" id="about">
           <p className="eyebrow"><span /> AVAILABLE FOR SELECT PROJECTS</p>
           <h1>
-            Thoughtful
+            Keep
             <br />
-            design, <span>made</span>
+            Moving <span>Forward</span>
             <br />
-            to matter.
+           .
           </h1>
           <p className="hero-description">
-            I&apos;m Angeline, a designer and creative developer building
-            considered digital experiences for people and brands.
+            I&apos;m Angeline, I&apos;m studying biomedical science undergraduate degree in Hongkong/China and 
+            is interested in entering the cosmetics/skincare industry.
           </p>
           <a className="text-link" href="#work">
             Explore my work <span aria-hidden="true">↓</span>
