@@ -114,7 +114,7 @@ export default function Home() {
             <span className="artwork-caption"></span>
           </div>
           <div className="card-bottomline">
-            <span>Angeline ALisiswanto Fransiscus</span>
+            <span>Angeline Alisiswanto Fransiscus</span>
             <span className="round-arrow" aria-hidden="true">↗</span>
           </div>
         </a>
