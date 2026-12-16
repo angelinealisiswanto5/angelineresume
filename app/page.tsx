@@ -12,6 +12,26 @@ const skills = [
   },
 ];
 
+const education = [
+  {
+    GraduationYear: "2025",
+    Institution: "Sekolah Bogor Raya",
+    Major: "International Baccalaureate program ",
+    Merit: "-",
+  },
+  {
+    GraduationYear: "2026",
+    Institution: "East China Normal University(华东师范大学)",
+    Major: "Chinese Intensive Program ",
+    Merit: "-",
+  }
+    {
+    GraduationYear: "2027",
+    Institution: "East China Normal University(华东师范大学)",
+    Major: "Pre Advanced Business Chinese Program ",
+    Merit: "-",
+  }
+];
 const experiences = [
   {
     period: "SEPTEMBER 2025 — JUNE 2026",
@@ -142,6 +162,33 @@ export default function Home() {
                 <p>{experience.company}</p>
               </div>
               <p className="experience-details">{experience.details}</p>
+            </article>
+          ))}
+        </div>
+        
+      </section>
+      <section className="experience-section" id="Education">
+        <div className="experience-heading">
+          <div>
+            <p className="section-eyebrow">HERE&apos;S MY SKILL SET</p>
+            <h2>Skills</h2>
+          </div>
+          <div className="experience-counter" aria-label={`${education.length} skill entries`}>
+            <span className="counter-number">{String(education.length).padStart(2, "0")}</span>
+            <span className="counter-label">EDUCATION<br />BACKGROUND</span>
+          </div>
+        </div>
+
+        <div className="experience-list">
+          {education.map((edu, index) => (
+            <article className="experience-item" key={edu.Major}>
+              <span className="experience-index">0{index + 1}</span>
+              <p className="experience-period">{edu.GraduationYear}</p>
+              <div className="experience-role">
+                <h3>{edu.Major}</h3>
+                <p>{edu.Merit}</p>
+              </div>
+              <p className="experience-details">{edu.Institution}</p>
             </article>
           ))}
         </div>
